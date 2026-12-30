@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "@fontsource-variable/figtree";
+@theme {
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --color-ink: #17252a; --color-soft: #5b6b70; --color-line: #dfe5e4; --color-bg: #f5f7f6;
+  --color-pri: #0b5c5e; --color-prid: #084446; --color-pale: #e3efee; --color-sun: #f2b705; --color-bad: #b3261e; --color-ok: #1c6b3c;
+}
+body { background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+button, a, select { cursor: pointer; } button:disabled { cursor: not-allowed; opacity: .55; }
+:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 2px; }
+dialog::backdrop { background: rgb(10 25 28 / .55); }
+@layer components {
+  .btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-pri px-5 text-[15px] font-semibold text-white transition-colors hover:bg-prid; }
+  .btn2 { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 text-[15px] font-semibold text-ink transition-colors hover:border-pri hover:text-pri; }
+  .sm { @apply min-h-9 px-3 text-sm; }
+  .inp { @apply min-h-11 w-full rounded-lg border border-[#b9c5c4] bg-white px-3 py-2 text-base text-ink placeholder:text-[#7c8a8c]; }
+  .box { @apply rounded-xl border border-line bg-white p-4 sm:p-5; }
+  .lnk { @apply font-semibold text-pri underline-offset-4 hover:underline; }
+  .h1 { @apply text-2xl font-extrabold tracking-tight text-balance sm:text-[28px]; }
+  .h2 { @apply text-lg font-bold tracking-tight sm:text-xl; }
+  .num { font-variant-numeric: tabular-nums; }
+}
+.leaflet-container { font: inherit; z-index: 0; } .pz-pin { color: var(--color-pri); filter: drop-shadow(0 2px 2px rgb(0 0 0 / .35)); } .pz-pin.on { color: var(--color-bad); }
+body { padding-bottom: env(safe-area-inset-bottom); }
+.scroller { scrollbar-width: none; } .scroller::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

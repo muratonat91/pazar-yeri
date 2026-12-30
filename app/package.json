@@ -1,0 +1,34 @@
+{
+  "name": "pazaryeri",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.2.0",
+    "@voxyfy/anadoluship": "1.0.1",
+    "express": "^5.3.0",
+    "fast-xml-parser": "^5.12.2",
+    "leaflet": "^1.9.4",
+    "nodemailer": "^11.2.0",
+    "pg": "^8.23.1",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  },
+  "overrides": {
+    "@voxyfy/anadoluship": {
+      "fast-xml-parser": "$fast-xml-parser"
+    }
+  }
+}
